@@ -1,0 +1,138 @@
+:root {
+    --bg: #F6F5F1;
+    --surface: #FFFFFF;
+    --ink: #21262B;
+    --ink-soft: #5B6169;
+    --line: #E1DFD7;
+    --brand: #2F5D50;      /* hijau tua - identitas utama */
+    --brand-soft: #E7EFEA;
+    --good: #2F6F4E;       /* kondisi baik */
+    --good-bg: #E6F1EA;
+    --bad: #A8492E;        /* kondisi rusak - terracotta/karat */
+    --bad-bg: #F5E7E1;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', -apple-system, sans-serif;
+}
+
+.navbar-lab {
+    background-color: var(--brand);
+}
+
+.navbar-lab .navbar-brand,
+.navbar-lab .nav-link {
+    color: #F6F5F1 !important;
+    font-weight: 600;
+}
+
+.navbar-lab .nav-link.active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer-lab {
+    background-color: var(--surface);
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+.hero-lab {
+    border-bottom: 1px solid var(--line);
+    padding: 2.5rem 0;
+}
+
+.hero-lab h1 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.hero-lab p {
+    color: var(--ink-soft);
+    max-width: 640px;
+}
+
+/* Kartu ringkasan dashboard */
+.stat-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    height: 100%;
+}
+
+.stat-card .stat-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    margin-bottom: 0.4rem;
+}
+
+.stat-card .stat-value {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.stat-card.stat-total { border-left: 4px solid var(--brand); }
+.stat-card.stat-good  { border-left: 4px solid var(--good); }
+.stat-card.stat-bad   { border-left: 4px solid var(--bad); }
+
+/* Label kode inventaris ala label aset fisik */
+.kode-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.82rem;
+    background: var(--brand-soft);
+    color: var(--brand);
+    border: 1px dashed var(--brand);
+    border-radius: 4px;
+    padding: 2px 8px;
+    display: inline-block;
+    letter-spacing: 0.03em;
+}
+
+.badge-baik {
+    background: var(--good-bg);
+    color: var(--good);
+    font-weight: 600;
+}
+
+.badge-rusak {
+    background: var(--bad-bg);
+    color: var(--bad);
+    font-weight: 600;
+}
+
+.table thead {
+    background: var(--brand-soft);
+}
+
+.table thead th {
+    color: var(--brand);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: none;
+}
+
+.card-panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.btn-brand {
+    background-color: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
+}
+
+.btn-brand:hover {
+    background-color: #24463c;
+    border-color: #24463c;
+    color: #fff;
+}
